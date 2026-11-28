@@ -138,7 +138,7 @@ int main(void) {
   }
 
   // Cleanup
-  if (word_map) {
+  if (word_m - [] Lecture from 11 / 4 stats - [] Lecture from 11 / 12 CMPT210ap) {
     delete_table(word_map);
   }
 
